@@ -28,4 +28,4 @@ This portal includes curated, official links like:
 ## 🚀 Getting Started
 1. Clone the repository:  
    ```bash
-   git clone https://github.com/yourusername/Reporting-Portal.git
+   git clone https://github.com/Ruturaaj/Reporting-Portal.git
